@@ -1,0 +1,135 @@
+/*
+Palette Warna:
+- Hijau Kebiruan Gelap: #5A827E
+- Hijau Keabu-abuan Sedang: #84AE92
+- Hijau Muda Pucat: #B9D4AA
+- Kuning Pucat: #FAFFCA
+*/
+
+:root {
+    --color-dark-teal: #5A827E;
+    --color-medium-green: #84AE92;
+    --color-light-green: #B9D4AA;
+    --color-pale-yellow: #FAFFCA;
+}
+
+body {
+    background-color: var(--color-pale-yellow); /* Contoh penggunaan */
+}
+
+/* Navigasi / Sidebar */
+.sidebar {
+    background-color: var(--color-dark-teal) !important;
+}
+
+.sidebar .nav-link {
+    color: var(--color-pale-yellow) !important;
+}
+
+.sidebar .nav-link.active {
+    background-color: var(--color-medium-green) !important;
+    border-radius: 5px;
+}
+
+/* Navbar */
+.navbar-light.bg-light {
+    background-color: var(--color-light-green) !important;
+}
+
+/* Tombol Utama (Primary Button) */
+.btn-primary {
+    background-color: var(--color-dark-teal);
+    border-color: var(--color-dark-teal);
+}
+
+.btn-primary:hover {
+    background-color: #4A6B69;
+    border-color: #4A6B69;
+}
+
+/* Tombol Warning */
+.btn-warning {
+    background-color: var(--color-light-green);
+    border-color: var(--color-light-green);
+    color: #343a40;
+}
+
+.btn-warning:hover {
+    background-color: #A2C092;
+    border-color: #A2C092;
+}
+
+/* Tombol Danger */
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+/* Card */
+.card {
+    border-color: var(--color-medium-green);
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15) !important;
+    border-radius: 0.5rem;
+}
+
+/* Form Controls */
+.form-control {
+    border-radius: 0.3rem;
+    border: 1px solid var(--color-medium-green);
+    padding: 0.75rem 1rem;
+}
+
+.form-control:focus {
+    border-color: var(--color-dark-teal);
+    box-shadow: 0 0 0 0.25rem rgba(90, 130, 126, 0.25);
+}
+
+/* Tabel */
+.table {
+    --bs-table-bg: var(--color-pale-yellow);
+    --bs-table-striped-bg: #F5F7C7;
+    --bs-table-striped-color: #212529;
+    --bs-table-active-bg: #E0E2AE;
+    --bs-table-active-color: #212529;
+    --bs-table-hover-bg: #EAF0D2;
+    --bs-table-hover-color: #212529;
+    border-color: var(--color-medium-green);
+}
+
+.table thead {
+    background-color: var(--color-light-green);
+    color: var(--color-dark-teal);
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+    padding: 0.75rem;
+}
+
+/* Animasi Dasar (Contoh) */
+.fade-target {
+    opacity: 0;
+}
+
+.fade-target.is-loaded {
+    animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.hover-effect {
+    transition: transform 0.3s ease-in-out;
+}
+
+.hover-effect:hover {
+    transform: translateY(-5px);
+} 
